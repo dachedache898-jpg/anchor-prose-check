@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anchor-prose-check"
+version = "0.1.0"
+description = "Deterministic bilingual (English & Romanian) anchor-preserving prose and anti-AI-slop verifier for LLM-assisted editing workflows."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["nlp", "linter", "prose", "llm", "ai-editing", "fact-checking", "romanian", "english", "agent-skills"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.scripts]
+anchor-prose-check = "anchor_prose_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
